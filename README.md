@@ -112,6 +112,32 @@ Anomaly Percentage: 4.69%
 
 ---
 
+## 📸 Screenshots
+
+### System Architecture
+
+This diagram illustrates the complete workflow of AILAAD, from log preprocessing to hybrid AI analysis.
+
+![System Architecture](screenshots/data-flow.png)
+
+---
+
+### Hybrid Anomaly Detection Report
+
+The system detects anomalous log entries, calculates anomaly scores using Isolation Forest, and generates AI-assisted security analysis with severity levels and remediation suggestions.
+
+![Detection Results - 1](screenshots/detection-1.png)
+
+![Detection Results - 2](screenshots/detection-2.png)
+
+---
+
+### Project Structure
+
+Repository organization and source files.
+
+![Project Structure](screenshots/project-structure.png)
+
 ## 📈 Future Improvements
 
 - Real-time log monitoring
