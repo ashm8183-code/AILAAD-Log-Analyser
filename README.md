@@ -124,7 +124,7 @@ Anomaly Percentage: 4.69%
 
 ## 👨‍💻 Author
 
-**Ashiq M**
+**Ashiq Mohammad**
 
 B.Tech in Artificial Intelligence & Data Science
 
