@@ -150,7 +150,7 @@ Repository organization and source files.
 
 ## 👨‍💻 Author
 
-**Ashiq Mohammad**
+**Ashiq Mohammad Abdul Ali**
 
 B.Tech in Artificial Intelligence & Data Science
 
